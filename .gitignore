@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# PyInstaller — artefatos de build e executaveis compilados
+build/
+dist/
+
+# IDE
+.idea/
+
+# Claude Code — configuracoes locais de maquina
+.claude/settings.local.json
